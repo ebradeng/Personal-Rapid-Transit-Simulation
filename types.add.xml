@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+
+    <vType id="cable_car"
+           vClass="cable_car"
+           length="4"
+           accel="2.0"
+           decel="3.0"
+           maxSpeed="5"/>
+
+</additional>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-24 14:42:43 by Eclipse SUMO netedit Version 1.24.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Routes -->
+    <route id="dummy" edges="E0"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <vehicle id="pod1" type="cable_car" depart="1.00" route="dummy"/>
+    <vehicle id="pod2" type="cable_car" depart="2.00" route="dummy"/>
+    <vehicle id="pod3" type="cable_car" depart="3.00" route="dummy"/>
+    <vehicle id="pod4" type="cable_car" depart="4.00" route="dummy"/>
+    <vehicle id="pod5" type="cable_car" depart="5.00" route="dummy"/>
+    <vehicle id="pod6" type="cable_car" depart="6.00" route="dummy"/>
+    <vehicle id="pod7" type="cable_car" depart="7.00" route="dummy"/>
+    <vehicle id="pod8" type="cable_car" depart="8.00" route="dummy"/>
+    <vehicle id="pod9" type="cable_car" depart="9.00" route="dummy"/>
+    <vehicle id="pod10" type="cable_car" depart="10.00" route="dummy"/>
+    <vehicle id="pod11" type="cable_car" depart="11.00" route="dummy"/>
+    <vehicle id="pod12" type="cable_car" depart="12.00" route="dummy"/>
+    <vehicle id="pod13" type="cable_car" depart="13.00" route="dummy"/>
+    <vehicle id="pod14" type="cable_car" depart="14.00" route="dummy"/>
+    <vehicle id="pod15" type="cable_car" depart="15.00" route="dummy"/>
+    <vehicle id="pod16" type="cable_car" depart="16.00" route="dummy"/>
+    <vehicle id="pod17" type="cable_car" depart="17.00" route="dummy"/>
+    <vehicle id="pod18" type="cable_car" depart="18.00" route="dummy"/>
+    <vehicle id="pod19" type="cable_car" depart="19.00" route="dummy"/>
+    <vehicle id="pod20" type="cable_car" depart="20.00" route="dummy"/>
+    <vehicle id="pod21" type="cable_car" depart="21.00" route="dummy"/>
+    <vehicle id="pod22" type="cable_car" depart="22.00" route="dummy"/>
+    <vehicle id="pod23" type="cable_car" depart="23.00" route="dummy"/>
+    <vehicle id="pod24" type="cable_car" depart="24.00" route="dummy"/>
+    <vehicle id="pod25" type="cable_car" depart="25.00" route="dummy"/>
+    <vehicle id="pod26" type="cable_car" depart="26.00" route="dummy"/>
+    <vehicle id="pod27" type="cable_car" depart="27.00" route="dummy"/>
+    <vehicle id="pod28" type="cable_car" depart="28.00" route="dummy"/>
+    <vehicle id="pod29" type="cable_car" depart="29.00" route="dummy"/>
+    <vehicle id="pod30" type="cable_car" depart="30.00" route="dummy"/>
+    <vehicle id="pod31" type="cable_car" depart="31.00" route="dummy"/>
+    <vehicle id="pod32" type="cable_car" depart="32.00" route="dummy"/>
+    <vehicle id="pod33" type="cable_car" depart="33.00" route="dummy"/>
+    <vehicle id="pod34" type="cable_car" depart="34.00" route="dummy"/>
+    <vehicle id="pod35" type="cable_car" depart="35.00" route="dummy"/>
+    <vehicle id="pod36" type="cable_car" depart="36.00" route="dummy"/>
+    <vehicle id="pod37" type="cable_car" depart="37.00" route="dummy"/>
+    <vehicle id="pod38" type="cable_car" depart="38.00" route="dummy"/>
+    <vehicle id="pod39" type="cable_car" depart="39.00" route="dummy"/>
+    <vehicle id="pod40" type="cable_car" depart="40.00" route="dummy"/>
+    <vehicle id="pod41" type="cable_car" depart="41.00" route="dummy"/>
+    <vehicle id="pod42" type="cable_car" depart="42.00" route="dummy"/>
+    <vehicle id="pod43" type="cable_car" depart="43.00" route="dummy"/>
+    <vehicle id="pod44" type="cable_car" depart="44.00" route="dummy"/>
+    <vehicle id="pod45" type="cable_car" depart="45.00" route="dummy"/>
+    <vehicle id="pod46" type="cable_car" depart="46.00" route="dummy"/>
+    <vehicle id="pod47" type="cable_car" depart="47.00" route="dummy"/>
+    <vehicle id="pod48" type="cable_car" depart="48.00" route="dummy"/>
+    <vehicle id="pod49" type="cable_car" depart="49.00" route="dummy"/>
+    <vehicle id="pod50" type="cable_car" depart="50.00" route="dummy"/>
+</routes>
